@@ -1,0 +1,14 @@
+{
+	"nodes":[
+		{"id":"6066513fc217845c","type":"text","text":"不同年级老师匹配\n不同的机器人","x":-627,"y":-400,"width":207,"height":60},
+		{"id":"546b26b852b0718c","type":"text","text":"sop","x":-360,"y":-400,"width":250,"height":60},
+		{"id":"75efa7cd5fe26c2a","type":"text","text":"辅导老师企微的tag-","x":-980,"y":-400,"width":200,"height":60},
+		{"id":"c86169b61963924b","type":"text","text":"后台","x":-980,"y":-540,"width":140,"height":60},
+		{"id":"83942227777ec68d","type":"text","text":"后续知识库的更新维护","x":-648,"y":-260,"width":250,"height":60,"color":"2"}
+	],
+	"edges":[
+		{"id":"7bb0e332fd5af414","fromNode":"75efa7cd5fe26c2a","fromSide":"right","toNode":"6066513fc217845c","toSide":"left"},
+		{"id":"0e82e2f18a1eb988","fromNode":"6066513fc217845c","fromSide":"right","toNode":"546b26b852b0718c","toSide":"left"},
+		{"id":"f6ef1acca94130b7","fromNode":"6066513fc217845c","fromSide":"bottom","toNode":"83942227777ec68d","toSide":"top"}
+	]
+}

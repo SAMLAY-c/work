@@ -1,0 +1,3 @@
+@echo off
+echo 正在打开Obsidian今日日报...
+start obsidian://advanced-uri?vault=work&daily=true

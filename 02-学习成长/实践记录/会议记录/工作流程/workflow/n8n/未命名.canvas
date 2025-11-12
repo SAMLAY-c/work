@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"cb26c2c569e6b09f","type":"text","text":"![[Pasted image 20251007090527.png]]","x":-380,"y":-180,"width":563,"height":361},
+		{"id":"0e59e67f8b39f396","type":"text","text":"","x":-225,"y":231,"width":250,"height":60},
+		{"id":"3c6738b266b3c8a3","type":"text","text":"#### . 四种基本节点类型\n\n1. **触发节点 (Trigger Node)**：工作流的起点。告诉 n8n “在什么情况下开始工作”。\n    \n    - **手动触发**：你点一下按钮，它就运行。\n        \n    - **定时触发**：比如每天早上9点运行一次。\n        \n    - **事件触发**：比如收到一封新邮件、Google Sheet 新增一行数据时运行。\n        \n2. **执行节点 (Execution Node)**：负责具体“干活”的节点。\n    \n    - 比如：发送邮件、操作 Google Sheets、调用 AI 模型等。\n        \n3. **数据处理节点 (Data Manipulation Node)**：负责对数据进行整理、筛选、合并、修改。这是 n8n 的灵魂，后面会重点讲。\n    \n4. **逻辑节点 (Logic Node)**：负责判断和流程控制。\n    \n    - **IF 节点**：如果条件A成立，走上面；否则，走下面。\n        \n    - **Switch 节点**：根据不同的条件，分流到不同的路径（比如预算大于1000走A路径，小于1000走B路径）。","x":260,"y":-115,"width":531,"height":455}
+	],
+	"edges":[
+		{"id":"c08eb9cddaf56d4b","fromNode":"cb26c2c569e6b09f","fromSide":"bottom","toNode":"0e59e67f8b39f396","toSide":"top"}
+	]
+}

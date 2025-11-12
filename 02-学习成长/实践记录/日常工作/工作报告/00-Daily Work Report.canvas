@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"571e0ce9f00cf73a","type":"group","x":-1260,"y":-460,"width":400,"height":680,"color":"1","label":"代办"},
+		{"id":"ab62fbe4ef77ad34","x":-1660,"y":-880,"width":400,"height":300,"color":"2","type":"group","label":"done-20251009"},
+		{"id":"adee4e91a50d5c53","type":"group","x":-2120,"y":-460,"width":320,"height":325,"color":"3","label":"AI猜想"},
+		{"id":"d14c2a471e11123f","type":"group","x":-740,"y":-460,"width":313,"height":190,"label":"完成待同步"},
+		{"id":"6a483dd6e70f425c","type":"text","text":"1.学情报告第一部分群发：提示词+文档\n","x":-1245,"y":-440,"width":360,"height":60},
+		{"id":"433228f2f19781ae","type":"text","text":"","x":-720,"y":-340,"width":273,"height":50},
+		{"id":"10651c66fcc1f10f","type":"text","text":"批改效果的excel：燕姐","x":-720,"y":-440,"width":250,"height":60},
+		{"id":"728ff403eac163ad","type":"text","text":"企业的小红书运营","x":-2100,"y":-440,"width":250,"height":60},
+		{"id":"77d74f701009ee40","type":"text","text":"sop物料的图片部分","x":-2100,"y":-350,"width":250,"height":60},
+		{"id":"4703ee8ffd15708d","type":"text","text":"京剧版--小说//流行歌曲版本","x":-2100,"y":-265,"width":250,"height":50},
+		{"id":"6edbb0b4f2591936","type":"text","text":"学情报告群发---改内容--评审","x":-1240,"y":-340,"width":360,"height":50},
+		{"id":"05a9557ffdf61cb4","type":"text","text":"企微培训机器人\n1. 询问旭杰老师哪部分是重点","x":-1245,"y":-240,"width":360,"height":100},
+		{"id":"57aac6d5548d63e9","type":"text","text":"10.22-10.24 高赛赛老师","x":-1240,"y":-100,"width":250,"height":60},
+		{"id":"30e5b38d1e1ec6d4","type":"text","text":"2.语音的视频成本估算【minmax+阿里】\n找马老师核对人数","x":-1640,"y":-860,"width":355,"height":85},
+		{"id":"271aee68ddbf6a1a","type":"text","text":"学情报告并发：了解相关知识","x":-1640,"y":-750,"width":355,"height":50},
+		{"id":"c886809bd024cc6f","type":"text","text":"服务助手excel 表格版---提示词+需求文档","x":-1640,"y":-660,"width":360,"height":60}
+	],
+	"edges":[]
+}

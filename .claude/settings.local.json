@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(venvScriptsactivate:*)",
+      "Bash(pip install:*)",
+      "Bash(.venvScriptsactivate)",
+      "Bash(./venv/Scripts/activate:*)",
+      "Bash(./venv/Scripts/python.exe:*)",
+      "Bash(./venv/Scripts/pip.exe:*)",
+      "Bash(dir:*)",
+      "Bash(mkdir:*)",
+      "Bash(move:*)",
+      "Bash(mv:*)",
+      "Bash(cscript:*)",
+      "Read(//c/Users/13926/Desktop/**)",
+      "Bash(start:*)",
+      "Bash(code:*)",
+      "Bash(del:*)",
+      "Bash(findstr:*)",
+      "Bash(nul:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add origin:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(tasklist:*)",
+      "Bash(rm:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
